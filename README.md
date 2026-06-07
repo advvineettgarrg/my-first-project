@@ -1,1 +1,2 @@
 # My First Project
+This is my first time using Git and GitHub!
